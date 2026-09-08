@@ -32,7 +32,7 @@ A **PRISMA 2020–compliant systematic review** evaluating how multimodal AI —
 - ✅ Quantified the diagnostic advantage of multimodal fusion pipelines
 
 ---
-
+![Agenda](图片1.png)
 ## 🚨 Key Barriers Identified
 
 - 🔴 Over-reliance on **retrospective single-center** designs
